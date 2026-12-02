@@ -61,7 +61,7 @@ def fpgrowth(
     Returns
     -----------
     pandas DataFrame with columns ['support', 'itemsets'] of all itemsets
-      that are >= `min_support` and <= than `max_len`
+      that are >= `min_support` and <=  `max_len`
       (if `max_len` is not None).
       Each itemset in the 'itemsets' column is of type `frozenset`,
       which is a Python built-in type that behaves similarly to
